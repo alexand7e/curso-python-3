@@ -1,0 +1,18 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Saidas geradas pelos scripts (nao versionar - sao resultado, nao fonte)
+saidas/*
+!saidas/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
