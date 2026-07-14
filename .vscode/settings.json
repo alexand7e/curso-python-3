@@ -1,0 +1,19 @@
+{
+  // Aponta o VS Code para o Python do ambiente virtual do projeto (Windows).
+  // Se voce estiver no Linux/Mac, troque por ".venv/bin/python".
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+
+  // Abre o terminal ja dentro da pasta do projeto.
+  "python.terminal.activateEnvironment": true,
+
+  // Deixa a saida dos scripts em UTF-8 (acentos corretos no terminal do Windows).
+  "terminal.integrated.env.windows": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8"
+  },
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  }
+}
