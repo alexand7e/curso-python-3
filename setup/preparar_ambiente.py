@@ -40,8 +40,10 @@ BIBLIOTECAS = {
     "matplotlib": "matplotlib",
     "reportlab": "reportlab",
     "pypdf": "pypdf",
-    "python-docx": "python-docx",  # importado como "docx", mas instalado como python-docx
-    "pillow": "pillow",            # imagens (brasao, marca d'agua)
+    "python-docx": "python-docx",
+    "pillow": "pillow",
+    "streamlit": "streamlit",
+    "plotly": "plotly",
     "jupyter": "jupyter",
     "ipykernel": "ipykernel",
 }
@@ -122,7 +124,7 @@ def checar_vscode() -> None:
 
 def main() -> int:
     print("=" * 60)
-    print(" Diagnostico do ambiente - Modulo 2 (Automacao de Documentos)")
+    print(" Diagnostico do ambiente - Modulo 3 (Analise de Dados)")
     print("=" * 60)
 
     py_ok = checar_python()
@@ -132,7 +134,7 @@ def main() -> int:
 
     titulo("Resumo")
     if py_ok and not faltando:
-        print(f"  {OK} Tudo pronto! Pode abrir o notebook 00 e comecar. Bom curso! :)")
+        print(f"  {OK} Tudo pronto! Pode abrir notebooks/nb_etl.ipynb e comecar. Bom curso! :)")
         if not venv_ok:
             print(f"  {AVISO} (Dica: rode dentro do .venv para manter tudo organizado.)")
         return 0

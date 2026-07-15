@@ -1,11 +1,9 @@
-# Como comecar - passo a passo
+# Modulo 3 - Como comecar - passo a passo
 
 Escolha **um** dos dois caminhos:
 
-- **Caminho A - No seu computador (VS Code + Python).** Recomendado. E o mais
-  parecido com o trabalho de verdade.
+- **Caminho A - No seu computador (VS Code + Python).** Recomendado.
 - **Caminho B - Google Colab (pelo navegador).** Plano B, caso a instalacao trave.
-  Nao precisa instalar nada.
 
 ---
 

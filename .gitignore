@@ -10,8 +10,8 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Saidas geradas pelos scripts (nao versionar - sao resultado, nao fonte)
-saidas/*
-!saidas/.gitkeep
+saida/modulo3/*
+!saida/modulo3/.gitkeep
 
 # Sistema
 .DS_Store
